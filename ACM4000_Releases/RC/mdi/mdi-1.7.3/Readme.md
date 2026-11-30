@@ -1,4 +1,4 @@
-# [MDI 1.7.3](https://github.com/Altronic-LLC/Altronic-Public-Files/blob/main/ACM4000_Releases/PR/mdi/mdi-1.7.3/mdi-1.7.3.atf)
+# [MDI 1.7.3](https://github.com/Altronic-LLC/Altronic-Public-Files/blob/main/ACM4000_Releases/RC/mdi/mdi-1.7.3/mdi-1.7.3.atf)
 
 > **Copyright (c) 2026. All rights reserved.**  
 > Altronic, LLC  
@@ -6,16 +6,20 @@
 > Girard, Ohio 44420  
 > United States of America
 
-## Release Kind: Preview Release
+## Release Kind: Release Candidate
 
-For demonstration and shakedown. May contain incomplete features, 
-bugs of various severity.
+A pre-release version that has undergone significant testing and includes 
+all planned features and bug fixes, but may still require minor tweaks 
+or validation before the official stable release.
 
 ## Intended Use and Users
 
-An early release intended for internal testing and evaluation. Not
-validated for deployment on production systems; not for sale or general
-distribution.
+For initial operational evaluation and customer feedback, as controlled
+by Altronic Sales.
+
+This software is not for sale or general distribution.
+
+Upgraded from Preview Release to Release Candidate. The update file is the same one published as the 1.7.3 Preview Release; only its folder has changed.
 
 This release supersedes [MDI 1.7.2](https://github.com/Altronic-LLC/Altronic-Public-Files/blob/main/ACM4000_Releases/PR/mdi/mdi-1.7.2/). It is **MDI 1.7.2 with two fixes and nothing else**: the on-screen keyboard and the datalog export. Everything else in the unit's software is the same as in 1.7.2. Like 1.7.2, it contains every change made since MDI 1.1.17, so a unit on 1.1.17 can go straight to 1.7.3. Those changes are described in the [MDI 1.7.2 notes](https://github.com/Altronic-LLC/Altronic-Public-Files/blob/main/ACM4000_Releases/PR/mdi/mdi-1.7.2/Readme.md).
 
@@ -80,7 +84,7 @@ This applies to the hourly export and to **Export Data** (the download icon unde
 
 ### ACM-4000 bootloader update version 1.7.3
 
-[MDI 1.7.3](https://github.com/Altronic-LLC/Altronic-Public-Files/blob/main/ACM4000_Releases/PR/mdi/mdi-1.7.3/mdi-1.7.3.atf)
+[MDI 1.7.3](https://github.com/Altronic-LLC/Altronic-Public-Files/blob/main/ACM4000_Releases/RC/mdi/mdi-1.7.3/mdi-1.7.3.atf)
 
 ## Update Instructions
 
@@ -89,7 +93,7 @@ This applies to the hourly export and to **Export Data** (the download icon unde
 
 ### For ACM-4000 on MDI 1.1.x up to 1.6.x
 
-1. **Download MDI 1.7.3**: [Download from GitHub](https://github.com/Altronic-LLC/Altronic-Public-Files/raw/refs/heads/main/ACM4000_Releases/PR/mdi/mdi-1.7.3/mdi-1.7.3.atf?download=)
+1. **Download MDI 1.7.3**: [Download from GitHub](https://github.com/Altronic-LLC/Altronic-Public-Files/raw/refs/heads/main/ACM4000_Releases/RC/mdi/mdi-1.7.3/mdi-1.7.3.atf?download=)
 2. **Prepare USB**: Copy downloaded file onto USB Flash Drive
 3. **Prepare Device**: Power on ACM-4000 which you would like to update
 4. **Connect USB**: Insert USB Flash Drive into ACM-4000

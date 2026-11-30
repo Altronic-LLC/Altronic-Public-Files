@@ -1,3 +1,9 @@
+# [MDI 1.7.3](https://github.com/Altronic-LLC/Altronic-Public-Files/blob/main/ACM4000_Releases/RC/mdi/mdi-1.7.3/mdi-1.7.3.atf)
+
+Release Candidate, upgraded from Preview Release. Supersedes 1.7.2, and contains every change since 1.1.17, so a unit on 1.1.17 can go straight to 1.7.3. New since 1.7.2: tapping a key on the on-screen keyboard no longer closes the keyboard without typing, and the datalog export catches up in one step after being more than a week behind. Installing replaces the Master AWI with 2.0.7. Full notes: [mdi-1.7.3/Readme.md](https://github.com/Altronic-LLC/Altronic-Public-Files/blob/main/ACM4000_Releases/RC/mdi/mdi-1.7.3/Readme.md).
+
+---
+
 # [MDI 1.1.11](https://github.com/Altronic-LLC/Altronic-Public-Files/blob/main/ACM4000_Releases/RC/1.1.11/mdi-1.1.11.atf)
 
 > **Copyright (c) 2025. All rights reserved.**  
