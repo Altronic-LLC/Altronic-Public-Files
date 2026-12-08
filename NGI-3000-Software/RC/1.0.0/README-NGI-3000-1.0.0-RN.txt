@@ -22,7 +22,7 @@ Release Candidate.
 
 This is the NGI-3000 Update Bundle. It updates the software and firmware on every module of an NGI-3000 in a single step from the config tool, in place of installing each CM4 package and ST firmware image separately.
 
-It is for use in internal testing.
+It is for use by distributors and customers.
 
 ## What has Changed from Previous Version
 
