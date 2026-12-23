@@ -1,7 +1,7 @@
 # VariSpark Flasher — User Guide
 
 The VariSpark Flasher loads new application firmware into a VariSpark Slave
-ignition over CAN. It is one Windows program: no installer and no key file.
+ignition over CAN. It is one Windows program with nothing to install.
 It runs on your PC and shows its screen in your web browser.
 
 ## What you need
@@ -25,7 +25,7 @@ It runs on your PC and shows its screen in your web browser.
    window opens and the tool's page opens in your browser at
    `http://127.0.0.1:8765`. If the page does not open, type that address into
    your browser. If Windows warns about an unrecognized program, choose
-   **More info → Run anyway** (the tool is not yet code-signed).
+   **More info → Run anyway**.
 2. **Check the status bar** under the title:
 
    | Status | Meaning |
