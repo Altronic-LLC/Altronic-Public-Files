@@ -87,4 +87,4 @@ Each file typically follows this format:
 ## Notes
 - These files represent **Altronic’s current standards**.  
 - Updates or revisions will be tagged and versioned in this repository.  
-- For questions or support, contact Altronic Support at **Altronic.Support@hoerbiger.com**.
+- For questions or support, contact Altronic Support at **support@altronic-llc.com**.
