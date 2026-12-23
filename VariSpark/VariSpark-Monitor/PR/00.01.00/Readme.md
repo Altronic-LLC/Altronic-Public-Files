@@ -36,9 +36,10 @@ Initial release.
 
 ## Known Issues
 
-* Windows may warn about an unrecognized program until the tool is code-signed.
-* Some values (spark voltage, current, angle) are shown in the firmware's raw
-  units.
+* Windows may warn about an unrecognized program. Choose **More info**, then
+  **Run anyway**.
+* Some values (spark voltage, current, angle) are shown in the unit's own
+  register units.
 * The tool must be restarted if the converter is unplugged.
 
 ## Where To Find This Release
@@ -63,10 +64,5 @@ Full instructions: [User-Guide.md](User-Guide.md).
 ## Target, Tools, and Equipment
 
 * Windows 10 or 11, 64-bit.
-* USB RS-485 converter (2-wire). Tested with a B&B Electronics isolated USB
-  RS-485 converter.
+* USB RS-485 converter (2-wire).
 * VariSpark Slave, Modbus RTU at 38400 8N1, node 1.
-
-## Design Source Repository
-
-* Source repositories are internal to Altronic.

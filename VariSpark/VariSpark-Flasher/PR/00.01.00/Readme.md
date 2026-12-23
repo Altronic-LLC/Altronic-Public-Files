@@ -31,13 +31,13 @@ bootloader already on the unit, then confirms the unit is running it.
 * Step-by-step progress, transfer speed and time remaining.
 * Clear "Flash complete" or "Flash failed" message when done.
 * Keeps a history of every flash (date, unit serial number, firmware CRC).
-* Single program: no installer and no separate key file.
+* Single program: nothing to install.
 
 ## Known Issues
 
-* After a normal power-up the unit's CAN runs at 250 kbit/s, so the tool may ask
-  you to switch the unit off and on to catch it in its bootloader.
-* Windows may warn about an unrecognized program until the tool is code-signed.
+* The tool may ask you to switch the unit off and on before it can load firmware.
+* Windows may warn about an unrecognized program. Choose **More info**, then
+  **Run anyway**.
 
 ## Where To Find This Release
 
@@ -65,9 +65,5 @@ Full instructions: [User-Guide.md](User-Guide.md).
 
 * Windows 10 or 11, 64-bit.
 * Kvaser or PEAK PCAN-USB CAN adapter. Tested with a Kvaser Leaf Light v2 and a
-  PEAK PCAN-USB (PEAK-Drivers 5.1.6).
+  PEAK PCAN-USB.
 * VariSpark Slave units with the VariSpark bootloader.
-
-## Design Source Repository
-
-* Source repositories are internal to Altronic.
